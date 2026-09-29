@@ -26,7 +26,7 @@ SCRAPERS = {
 def browser_context(browser_type: Browsers):
     if browser_type is Browsers.PLAYWRIGHT_FIREFOX:
         with sync_playwright() as p:
-            browser = p.firefox.launch(headless=False)
+            browser = p.firefox.launch(headless=True)
             page = browser.new_page()
             yield page
             browser.close()

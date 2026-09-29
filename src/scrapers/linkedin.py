@@ -51,7 +51,9 @@ def linkedin_scrape_urls(conn: Connection, page: Page, config: dict[str, Any], p
     dismiss_button = page.get_by_role("button", name="Dismiss")
     if dismiss_button.count() and dismiss_button.is_visible():
         dismiss_button.click()
-    page.get_by_role("button", name="Reject").click()
+    reject_button = page.get_by_role("button", name="Reject")
+    if reject_button.count() and reject_button.is_visible():
+        reject_button.click()
     # page.get_by_role("button", name="Close").click()
 
     job_cards = page.locator("ul.jobs-search__results-list > li")
@@ -59,6 +61,7 @@ def linkedin_scrape_urls(conn: Connection, page: Page, config: dict[str, Any], p
     i = 0
     while i < count:
         scraped_url = ""
+        dismiss_button = page.get_by_role("button", name="Dismiss")
         if dismiss_button.count() and dismiss_button.is_visible():
             dismiss_button.click()
         current_job = job_cards.nth(i)
