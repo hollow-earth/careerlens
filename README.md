@@ -14,7 +14,7 @@ The goal is simple: spend less time looking for jobs and more time applying to t
 
 ## Project Status
 
-CareerLens is a working personal prototype. It is usable end-to-end, but some features and internal components are still being refined.
+CareerLens is a working personal prototype. It is usable end-to-end, but some features and internal components should be refined.
 
 ## How To Run
 ```bash
@@ -135,19 +135,6 @@ Some current limitations include:
 - Company blacklist can only be set directly through the database.
 
 These limitations are known and are part of the current prototype.
-
-## Planned Features
-Some ideas currently on the roadmap:
-
-- Additional job-source scrapers
-- Further refactoring and cleanup of the processing pipeline
-- Improved UI/UX
-- Better scraping interruption and cancellation support
-- More flexible job-source configuration
-- Additional filtering and recommendation options
-- Access to the discarded table along with infinite scrolling
-- Improved resource management for local LLMs
-- The project is intentionally being released as a working prototype rather than waiting for every planned feature to be completed.
 
 ## Important: Automated Access
 
