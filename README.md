@@ -4,12 +4,12 @@ A privacy-focused, local-first, AI-powered job search and recommendation engine 
 The goal is simple: spend less time looking for jobs and more time applying to the right ones.
 
 <p align="center">
-  <img width="48%" alt="260908_21h22m58s_screenshot" src="https://github.com/user-attachments/assets/12544bfc-34f7-4170-be8c-c21d61a0a742" />
-  <img width="48%" alt="260908_21h23m59s_screenshot" src="https://github.com/user-attachments/assets/df4033d4-1902-4445-8e41-d9b2afe1b7be" />
+  <img width="48%" height="1269" alt="1788917372797" src="https://github.com/user-attachments/assets/19b33340-d57f-485b-947a-6f1685d8f44e" />
+  <img width="48%" height="1274" alt="1788917372822" src="https://github.com/user-attachments/assets/27cad0aa-3732-4c69-932d-d1246122bcf1" />
 </p>
 <p align="center">
-  <img width="48%" alt="260908_21h24m18s_screenshot" src="https://github.com/user-attachments/assets/ba4345bf-a3c2-460c-a7ea-b06d6894271c" />
-  <img width="48%" alt="260908_21h25m02s_screenshot" src="https://github.com/user-attachments/assets/2ae45286-4fb4-4890-a22b-8505e1994562" />
+  <img width="48%" height="1280" alt="1788917373028" src="https://github.com/user-attachments/assets/34b34f9d-4d34-40f0-b3a3-1f7121424496" />
+  <img width="48%" height="1270" alt="1788917373277" src="https://github.com/user-attachments/assets/5ef99e40-8def-4fa2-9248-7e1593182905" />
 </p>
 
 ## Project Status
